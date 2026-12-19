@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 数据构建脚本的原始缓存（体积较大，不提交）
+/scripts/cache/

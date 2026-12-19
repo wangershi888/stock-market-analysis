@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // 数据管线本地缓存（不提交）
+    "scripts/cache/**",
   ]),
 ]);
 

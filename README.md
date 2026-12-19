@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# A+H 行业全景 · 申万行业地图
 
-## Getting Started
+覆盖**全部 A 股 + 港股**的行业分类查看工具：按申万 2021 一级 / 二级行业归类，支持全局搜索（代码 / 简称 / 拼音 / 行业名），并以交互式图谱呈现行业之间的产业链逻辑关系。
 
-First, run the development server:
+数据保存在本地（`src/data/stocks.json`），页面完全离线可用。
+
+## 功能
+
+- **行业全景**：31 个申万一级行业按产业链层级（资源与能源 → 材料与能源转化 → 装备与科技 → 制造与配套 → 消费与服务 → 金融支持）排列；点击任意行业查看旗下全部二级行业与 A+H 标的。
+- **龙头标记**：每个板块人工梳理核心龙头（`src/data/leaders.ts`，覆盖 31 个一级 / 124 个二级行业，A+H 两地上市自动双边标记）：行业卡片显示龙头速览，行业详情顶部有「核心龙头」快捷条，标的芯片与列表带金色 ★ 龙头徽标并置顶，搜索同分时龙头优先。
+- **全部标的表**：虚拟滚动列表呈列全部 8371 只标的（A 股 5588 + 港股 2783），支持 全部 / A股 / 港股 / AH 两地 筛选。
+- **全局搜索**：支持股票代码、中文简称、拼音首字母（`gzmt`）、全拼（`guizhoumaotai`）以及行业名称；快捷键 `/` 或 `Ctrl/Cmd + K` 聚焦搜索框。
+- **产业链关系**：88 条一级行业关系边 + 4 条重点产业链（能源基础链、汽车制造链、地产周期链、半导体算力链）；点击节点高亮上下游并给出逻辑解读，节点可下钻到对应申万行业标的。
+- **AH 两地上市**：自动配对 200 家 A+H 公司，提供专门列表与详情抽屉内的跨市场对照；行业分类沿用 A 股申万口径，保证同一家公司口径一致。
+- **标的详情抽屉**：申万一级 / 二级归属（可点击跳转）、行业逻辑定位、AH 对照切换。
+
+## 快速开始
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # 开发服务器 http://localhost:3000
+npm run build    # 生产构建
+npm start        # 启动生产服务
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 数据说明
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+数据由 `scripts/fetch-data.mjs` 构建并写入 `src/data/stocks.json`：
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| 数据 | 来源 | 说明 |
+| --- | --- | --- |
+| A 股在册清单 | 新浪财经 A 股列表 | 当前上市的沪 / 深 / 北交所标的，过滤退市残留 |
+| A 股申万行业 | 东方财富 A 股列表 `f100` 字段 | 直接返回申万二级名称，经 `scripts/sw-mapping.mjs` 归并到 31 个申万一级 |
+| 港股在册清单 | 新浪财经港股列表 | 剔除人民币双柜台（8xxxx 代码） |
+| 港股行业 | 东方财富港股 F10 档案（`INDUSTRY_TYPE`） | 经 `scripts/hk-mapping.mjs` 映射到同一套申万一级 / 二级；A+H 公司直接沿用 A 股分类 |
+| AH 配对 | A/H 简称匹配 + 人工别名表 + 排除表 | 共 200 对 |
 
-## Learn More
+刷新数据：
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run fetch-data              # 优先使用 scripts/cache 缓存，缺失时联网抓取
+node scripts/fetch-data.mjs --refresh   # 忽略缓存全量重抓
+node scripts/fetch-data.mjs --list-ah   # 输出 AH 配对清单
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+> 注意：东方财富 `push2` 接口有 IP 级限流，脚本已内置缓存与重试；抓取频率过高时可能长时间无法刷新，复用缓存即可。
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 目录结构
 
-## Deploy on Vercel
+```
+scripts/
+  fetch-data.mjs        # 数据管线：抓取 + 行业映射 + AH 配对 + 拼音生成 -> src/data/stocks.json
+  sw-mapping.mjs        # 申万二级 -> 一级映射（128 个二级）
+  hk-mapping.mjs        # 港股 F10 行业 -> 申万映射（含代码 / 名称规则覆盖）
+src/
+  app/                  # Next.js App Router 页面与全局样式
+  data/
+    stocks.json         # 本地标的库（紧凑元组格式，约 550 KB）
+    leaders.ts          # 各申万一级行业核心龙头配置（人工梳理）
+    relations.ts        # 人工梳理的行业分层、88 条关系边与 4 条重点产业链
+  lib/stocks.ts         # 类型、索引、搜索（代码 / 简称 / 拼音）
+  components/
+    StockExplorer.tsx   # 主框架：搜索、Tab、状态与导航
+    IndustryOverview.tsx# 行业总览与行业详情
+    StockList.tsx       # 虚拟滚动标的表
+    StockDrawer.tsx     # 标的详情抽屉（含 AH 切换）
+    AhPairsView.tsx     # AH 两地上市列表
+    RelationView.tsx    # 产业链关系：全景图谱 + 重点链条 + 侧栏解读
+    IndustryGraph.tsx   # 通用 SVG 关系图组件
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 免责声明
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+本项目仅供行业研究与学习参考，不构成任何投资建议。行业分类来自公开数据源（东方财富 / 新浪财经），可能存在个别标的归类偏差。
