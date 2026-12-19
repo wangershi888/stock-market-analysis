@@ -13,6 +13,7 @@
 - **产业链关系**：88 条一级行业关系边 + 4 条重点产业链（能源基础链、汽车制造链、地产周期链、半导体算力链）；点击节点高亮上下游并给出逻辑解读，节点可下钻到对应申万行业标的。
 - **AH 两地上市**：自动配对 200 家 A+H 公司，提供专门列表与详情抽屉内的跨市场对照；行业分类沿用 A 股申万口径，保证同一家公司口径一致。
 - **标的详情抽屉**：申万一级 / 二级归属（可点击跳转）、行业逻辑定位、AH 对照切换。
+- **标的深度分析报告（PDF）**：通过内置 Skill `.claude/skills/stock-analysis` 生成（近 5 年 20 个季度财报 + 复合图表 + 历史 PE/PB 分位 + 目标价位区间与评级）。已生成报告的标的（如招商银行 600036 / 03968），在详情抽屉顶部会显示「深度分析报告 · PDF」入口，点击即可站内预览；报告 PDF 位于 `public/reports/<code>.pdf`，清单见 `src/data/reports.json`。
 
 ## 快速开始
 
@@ -45,9 +46,28 @@ node scripts/fetch-data.mjs --list-ah   # 输出 AH 配对清单
 
 > 注意：东方财富 `push2` 接口有 IP 级限流，脚本已内置缓存与重试；抓取频率过高时可能长时间无法刷新，复用缓存即可。
 
+## 标的深度分析 Skill
+
+`.claude/skills/stock-analysis/` 是一个可复用的 Claude Code Skill：对任意 A 股 / A+H 标的（港股 5 位代码会自动归一到 A 股财报）生成 6 页 A4 深度分析 PDF（基本面 → 收入结构 → 5 年季度业绩趋势 → 现金流/资产负债/银行专项 → 估值区间与目标价位 → 风险与附录），并把报告登记到应用里。
+
+```bash
+# 1) 抓取数据（缓存 12 小时，--refresh 强制刷新）→ reports/<code>/data.json
+node .claude/skills/stock-analysis/scripts/fetch-financials.mjs 招商银行
+# 2) 由模型撰写 reports/<code>/analysis.json（评级、结论、估值方法参数与假设）
+# 3) 生成 PDF 并更新 src/data/reports.json → public/reports/<code>.pdf
+node .claude/skills/stock-analysis/scripts/build-report.mjs 600036
+```
+
+- 方法论见 `references/methodology.md`（基于《投资基础》方法论整理）
+- 示例产物：`reports/600036/`（招商银行数据与分析）、`public/reports/600036.pdf`
+- 数据来源：东方财富 F10 财报（按 `ORG_TYPE` 自动选择银行 B / 通用 G / 保险 I / 证券 S 报表）、主营构成、分红、push2 行情与 push2his 日 K
+
 ## 目录结构
 
 ```
+.claude/skills/stock-analysis/   # 标的深度分析 Skill（SKILL.md + 方法论 + 数据/报告脚本）
+reports/<code>/                  # 每只标的的抓取数据 data.json 与分析结论 analysis.json
+public/reports/<code>.pdf        # 生成的报告 PDF（站内详情抽屉可预览）
 scripts/
   fetch-data.mjs        # 数据管线：抓取 + 行业映射 + AH 配对 + 拼音生成 -> src/data/stocks.json
   sw-mapping.mjs        # 申万二级 -> 一级映射（128 个二级）
@@ -63,7 +83,7 @@ src/
     StockExplorer.tsx   # 主框架：搜索、Tab、状态与导航
     IndustryOverview.tsx# 行业总览与行业详情
     StockList.tsx       # 虚拟滚动标的表
-    StockDrawer.tsx     # 标的详情抽屉（含 AH 切换）
+    StockDrawer.tsx     # 标的详情抽屉（含 AH 切换与深度报告 PDF 预览）
     AhPairsView.tsx     # AH 两地上市列表
     RelationView.tsx    # 产业链关系：全景图谱 + 重点链条 + 侧栏解读
     IndustryGraph.tsx   # 通用 SVG 关系图组件

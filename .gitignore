@@ -42,3 +42,13 @@ next-env.d.ts
 
 # 数据构建脚本的原始缓存（体积较大，不提交）
 /scripts/cache/
+
+# 报告生成的中间 HTML（PDF 与数据/.analysis 保留）
+/reports/*/report.html
+
+# Claude Code 本地设置（含个人权限配置，不提交）
+.claude/settings.local.json
+
+# 个人学习素材（仅本地保留，不纳入仓库）
+/yuque.md
+/yuque-assets/
