@@ -1,0 +1,1966 @@
+{
+ "meta": {
+  "code": "600025",
+  "name": "华能水电",
+  "market": "A",
+  "exchange": "SH",
+  "orgType": "通用",
+  "statementPrefix": "G",
+  "orgName": "华能澜沧江水电股份有限公司",
+  "orgNameEn": "Huaneng Lancang River Hydropower Inc.",
+  "emIndustry": "公用事业-电力-水电",
+  "csrcIndustry": "电力、热力、燃气及水生产和供应业-电力、热力生产和供应业",
+  "securitiesType": "上交所主板A股",
+  "industry": {
+   "l1": "公用事业",
+   "l2": "电力"
+  },
+  "ah": null,
+  "fetchedAt": "2026-12-22",
+  "dataCutoff": "2026-12-22",
+  "currency": "CNY",
+  "source": "东方财富 F10（datacenter / emweb） + push2 / push2his 行情",
+  "quoteFallback": false
+ },
+ "profile": {
+  "chairman": "孙卫",
+  "president": "尹述红",
+  "secretary": "龙健",
+  "website": "www.hnlcj.cn",
+  "email": "hnsd@lcjgs.chng.com.cn",
+  "phone": "0871-67216608,0871-67217745",
+  "address": "云南省昆明市官渡区世纪城中路1号",
+  "province": "云南",
+  "employees": 5351,
+  "regCapital": 1863109.4257,
+  "listingDate": "2017-12-15",
+  "issuePrice": 2.17,
+  "issueNum": null,
+  "mainBusinessScope": "国内外电力等能源资源的开发、建设、生产、经营和产品销售;电力等能源工程的投资、咨询、检修、维护及管理服务;对相关延伸产业的投资、开发、建设、生产、经营和产品销售;物资采购、销售及进出口业务。"
+ },
+ "quote": {
+  "price": 11.57,
+  "prevClose": 11.31,
+  "changePct": 2.3,
+  "high52": 11.94,
+  "low52": 8.66,
+  "totalShares": 18631094257,
+  "totalMarketCap": 215561760553.49,
+  "floatMarketCap": 215561760553.49,
+  "peDynamic": 21.4,
+  "pb": 2.95,
+  "hk": null
+ },
+ "businessReview": {
+  "reportDate": "2026-06-30",
+  "text": "（一）严守底线,安全环保巩固提升。公司扎实开展安全生产治本攻坚和提升年行动,全面筑牢安全环保基础。一是电力保供坚强有力。统筹水风光储协同增发,水电全力协调最大限度释放蓄能,新能源深化“水新同台”管理,实现上半年完成发电量548.49亿千瓦时,创历史同期新高,利用小时数区域对标领先。二是安全管控扎实有效。严格落实国资委安全生产“十条硬措施”,安全保持“零事故”。高效做好防汛措施落实和灾害防范,在苗尾功果桥高质量承办国家能源局防汛应急演练。三是生产管理优化提质。精益设备全生命周期管理,高质量检修机组82台次,精品率超93%,水电保持“零非停”。四是生态环保向深向优。乌弄龙、TB、黄登等5个电站入选国家水土保持示范工程创建申报名单,完成TB、瑞丽江一级环保标准化验收。（二）协同发力,绿色发展攻坚突围。全面做优发展支撑,战新发展提效推进。积极推动264万千瓦项目纳入云南省2026年第一批建设清单、区域第一。强化施工组织和要素保障,糯扎渡片区189万千瓦水光互补清洁能源基地项目全面开工。小湾投运国内首个全国产控制系统水光互补项目。深化战新产业研究布局,洱源10万千瓦全钒液流储能项目纳入云南省建设清单。公司首个虚拟电厂实现入市即盈利。2027年第一批新能源竞价机制电量再创新高、机制电价抵近上限。（三）挖潜增效,经营管理稳健提质。全维度深挖价值创造潜力,资产负债率较年初下降0.97个百分点。一是市场营销精益创效。协同长协稳基础、现货争效益,现货均价较中长期市场高9分。电力零售代理户数破万户,同比增长超13倍。实现“两个细则”及辅助服务市场、储能等新业态同比增收。二是成本管控纵深推进。认真落实习惯过紧日子要求,实现综合融资成本同比下降。（四）精准施策,企业治理持续增强。抓实改革赋能、治理优化、一流创建,推动治理水平不断提升。一是深化改革有序推进。优化公司管理界面及架构,高效完成营销机构调整及“厂管新能源”机构设置。二是治理基础不断夯实。高效优化决策管理体系,决策事项精简13.8%,提升依法治企水平。三是一流建设稳步提升。优化制定54项一流评价指标,清单化、节点化推动生产、基建等领域创一流。公司作为华能集团唯一发电企业入选国有企业世界一流专业领军重点企业。（五）夯基聚力,党的建设持续深化。高质高效加强党的建设,推动党建优势向治理效能深度转化。一是政治建设全面加强。开展“第一议题”学习30项,制定79项具体举措,推动习近平总书记重要指示批示和党中央决策部署落地见效。深入学习贯彻习近平总书记在中国华能考察时的重要讲话精神,全面掀起学习宣贯热潮。一体推进树立和践行正确政绩观学习教育“学查改”。二是党建引领赋能提效。深入开展“党旗领航、三色担当”党建品牌登高年暨“党建焕新”登高年专项行动,创建22个“红旗党支部”、318个“区岗队组”。公司6个集体获全国五一劳动奖状等荣誉。三是全面从严治党走深走实。系统谋划公司“三个深化”争当“三个领头示范”推进举措和“四个践行、四个切忌”实践标准,有效防范和纠治政绩观偏差。"
+ },
+ "composition": {
+  "periods": [
+   {
+    "date": "2026-06-30",
+    "label": "2026H1",
+    "byIndustry": [],
+    "byProduct": [
+     {
+      "name": "水力发电",
+      "income": 11851682896.89,
+      "ratio": 90.1448,
+      "cost": 4847142263.71,
+      "grossMargin": 59.1017
+     },
+     {
+      "name": "光伏发电",
+      "income": 980865830.1,
+      "ratio": 7.460500000000001,
+      "cost": 631310076.32,
+      "grossMargin": 35.6375
+     },
+     {
+      "name": "其他",
+      "income": 210907136.76,
+      "ratio": 1.6042,
+      "cost": 120449164.74,
+      "grossMargin": 42.89
+     },
+     {
+      "name": "风力发电",
+      "income": 103924703.48,
+      "ratio": 0.7905000000000001,
+      "cost": 29599563.97,
+      "grossMargin": 71.5183
+     }
+    ],
+    "byRegion": [
+     {
+      "name": "云南地区",
+      "income": 10489723982.86,
+      "ratio": 79.7857,
+      "cost": 4474736288.09,
+      "grossMargin": 57.341699999999996
+     },
+     {
+      "name": "四川地区",
+      "income": 1796768513.76,
+      "ratio": 13.666400000000001,
+      "cost": 924818384.87,
+      "grossMargin": 48.5288
+     },
+     {
+      "name": "柬埔寨",
+      "income": 438316896.64,
+      "ratio": 3.3339,
+      "cost": 120144660.72,
+      "grossMargin": 72.5895
+     },
+     {
+      "name": "缅甸",
+      "income": 419733011.94,
+      "ratio": 3.1925000000000003,
+      "cost": 107395634.46,
+      "grossMargin": 74.4133
+     },
+     {
+      "name": "江苏地区",
+      "income": 2838162.03,
+      "ratio": 0.021599999999999998,
+      "cost": 1406100.6,
+      "grossMargin": 50.4574
+     }
+    ]
+   },
+   {
+    "date": "2026-03-31",
+    "label": "2026FY",
+    "byIndustry": [
+     {
+      "name": "电力销售",
+      "income": 5690831900,
+      "ratio": 98.7508,
+      "cost": 2756809800,
+      "grossMargin": 51.556999999999995
+     },
+     {
+      "name": "其他业务",
+      "income": 71990700,
+      "ratio": 1.2491999999999999,
+      "cost": 9999800,
+      "grossMargin": 86.1096
+     }
+    ],
+    "byProduct": [
+     {
+      "name": "电力销售",
+      "income": 5690831900,
+      "ratio": 98.7508,
+      "cost": 2756809800,
+      "grossMargin": 51.556999999999995
+     },
+     {
+      "name": "其他业务",
+      "income": 71990700,
+      "ratio": 1.2491999999999999,
+      "cost": 9999800,
+      "grossMargin": 86.1096
+     }
+    ],
+    "byRegion": []
+   },
+   {
+    "date": "2025-12-31",
+    "label": "2025FY",
+    "byIndustry": [
+     {
+      "name": "电力行业",
+      "income": 26464419442.73,
+      "ratio": 99.5078,
+      "cost": 11389696036.83,
+      "grossMargin": 56.962199999999996
+     },
+     {
+      "name": "其他(补充)",
+      "income": 130911261.22,
+      "ratio": 0.4922,
+      "cost": 51547779.85,
+      "grossMargin": 60.6239
+     }
+    ],
+    "byProduct": [
+     {
+      "name": "水力发电",
+      "income": 24813566406.1,
+      "ratio": 93.3005,
+      "cost": 10271515790.94,
+      "grossMargin": 58.6052
+     },
+     {
+      "name": "太阳能光伏发电",
+      "income": 1447618109.09,
+      "ratio": 5.4431,
+      "cost": 1024419264.71,
+      "grossMargin": 29.2341
+     },
+     {
+      "name": "风力发电",
+      "income": 161166300.45,
+      "ratio": 0.606,
+      "cost": 75568231.13,
+      "grossMargin": 53.1116
+     },
+     {
+      "name": "其他(补充)",
+      "income": 130911261.22,
+      "ratio": 0.4922,
+      "cost": 51547779.85,
+      "grossMargin": 60.6239
+     },
+     {
+      "name": "储能",
+      "income": 40011667.48,
+      "ratio": 0.15039999999999998,
+      "cost": 16162330.45,
+      "grossMargin": 59.606
+     },
+     {
+      "name": "其他",
+      "income": 2056959.61,
+      "ratio": 0.0077,
+      "cost": 2030419.6,
+      "grossMargin": 1.2903
+     }
+    ],
+    "byRegion": [
+     {
+      "name": "云南",
+      "income": 21922940547.71,
+      "ratio": 82.4315,
+      "cost": 9276427598.77,
+      "grossMargin": 57.6862
+     },
+     {
+      "name": "四川",
+      "income": 3041315249.6,
+      "ratio": 11.4355,
+      "cost": 1574549930.23,
+      "grossMargin": 48.228
+     },
+     {
+      "name": "柬埔寨",
+      "income": 996255874.61,
+      "ratio": 3.746,
+      "cost": 286620866.74,
+      "grossMargin": 71.2302
+     },
+     {
+      "name": "缅甸",
+      "income": 497700489.8,
+      "ratio": 1.8714000000000002,
+      "cost": 249396635.99,
+      "grossMargin": 49.8902
+     },
+     {
+      "name": "其他(补充)",
+      "income": 130911261.22,
+      "ratio": 0.4922,
+      "cost": 51547779.85,
+      "grossMargin": 60.6239
+     },
+     {
+      "name": "江苏",
+      "income": 6207281.01,
+      "ratio": 0.0233,
+      "cost": 2701005.1,
+      "grossMargin": 56.48649999999999
+     }
+    ]
+   },
+   {
+    "date": "2025-06-30",
+    "label": "2025H1",
+    "byIndustry": [],
+    "byProduct": [
+     {
+      "name": "水力发电",
+      "income": 11911967669.13,
+      "ratio": 91.9211,
+      "cost": 4756523079.39,
+      "grossMargin": 60.069399999999995
+     },
+     {
+      "name": "太阳能光伏发电",
+      "income": 846522610.15,
+      "ratio": 6.532399999999999,
+      "cost": 338021764.69,
+      "grossMargin": 60.069399999999995
+     },
+     {
+      "name": "风力发电",
+      "income": 126572325.33,
+      "ratio": 0.9767,
+      "cost": 50541119.94,
+      "grossMargin": 60.069399999999995
+     },
+     {
+      "name": "其他",
+      "income": 73841034.55,
+      "ratio": 0.5698,
+      "cost": 38765824.24,
+      "grossMargin": 47.501
+     }
+    ],
+    "byRegion": [
+     {
+      "name": "云南地区",
+      "income": 10557838294.41,
+      "ratio": 81.4717,
+      "cost": 4223385234.9,
+      "grossMargin": 59.9976
+     },
+     {
+      "name": "四川地区",
+      "income": 1653612075.28,
+      "ratio": 12.760399999999999,
+      "cost": 725446044.11,
+      "grossMargin": 56.1296
+     },
+     {
+      "name": "柬埔寨地区",
+      "income": 454380302.91,
+      "ratio": 3.5062999999999995,
+      "cost": 129356148.36,
+      "grossMargin": 71.5313
+     },
+     {
+      "name": "缅甸地区",
+      "income": 290316694.28,
+      "ratio": 2.2403,
+      "cost": 104755284.98,
+      "grossMargin": 63.9169
+     },
+     {
+      "name": "江苏地区",
+      "income": 2756272.28,
+      "ratio": 0.0213,
+      "cost": 909075.91,
+      "grossMargin": 67.0179
+     }
+    ]
+   },
+   {
+    "date": "2025-03-31",
+    "label": "2025FY",
+    "byIndustry": [
+     {
+      "name": "电力销售",
+      "income": 5325413300,
+      "ratio": 98.8974,
+      "cost": 2416201400,
+      "grossMargin": 54.6288
+     },
+     {
+      "name": "其他(补充)",
+      "income": 59372100,
+      "ratio": 1.1026,
+      "cost": 13608600,
+      "grossMargin": 77.0791
+     }
+    ],
+    "byProduct": [
+     {
+      "name": "电力销售",
+      "income": 5325413300,
+      "ratio": 98.8974,
+      "cost": 2416201400,
+      "grossMargin": 54.6288
+     },
+     {
+      "name": "其他(补充)",
+      "income": 59372100,
+      "ratio": 1.1026,
+      "cost": 13608600,
+      "grossMargin": 77.0791
+     }
+    ],
+    "byRegion": []
+   },
+   {
+    "date": "2024-12-31",
+    "label": "2024FY",
+    "byIndustry": [
+     {
+      "name": "电力行业",
+      "income": 24669678605.48,
+      "ratio": 99.1483,
+      "cost": 10770121959.58,
+      "grossMargin": 56.3427
+     },
+     {
+      "name": "其他(补充)",
+      "income": 211928247.18,
+      "ratio": 0.8517,
+      "cost": 145852884.92,
+      "grossMargin": 31.1782
+     }
+    ],
+    "byProduct": [
+     {
+      "name": "水力发电",
+      "income": 23467018760.48,
+      "ratio": 94.3147,
+      "cost": 10114720466.62,
+      "grossMargin": 56.8981
+     },
+     {
+      "name": "太阳能光伏发电",
+      "income": 1001831120.13,
+      "ratio": 4.0264,
+      "cost": 520337600.43,
+      "grossMargin": 48.0613
+     },
+     {
+      "name": "其他(补充)",
+      "income": 211928247.18,
+      "ratio": 0.8517,
+      "cost": 145852884.92,
+      "grossMargin": 31.1782
+     },
+     {
+      "name": "风力发电",
+      "income": 174179997.82,
+      "ratio": 0.7000000000000001,
+      "cost": 108658015.88,
+      "grossMargin": 37.6174
+     },
+     {
+      "name": "其他",
+      "income": 26648727.05,
+      "ratio": 0.10709999999999999,
+      "cost": 26405876.65,
+      "grossMargin": 0.9113
+     }
+    ],
+    "byRegion": [
+     {
+      "name": "云南",
+      "income": 20677241041.31,
+      "ratio": 83.1025,
+      "cost": 8973894767.02,
+      "grossMargin": 56.6001
+     },
+     {
+      "name": "四川",
+      "income": 2521626124.24,
+      "ratio": 10.134500000000001,
+      "cost": 1295727218.14,
+      "grossMargin": 48.615399999999994
+     },
+     {
+      "name": "柬埔寨",
+      "income": 903920397.71,
+      "ratio": 3.6329000000000002,
+      "cost": 291636252.08,
+      "grossMargin": 67.7365
+     },
+     {
+      "name": "缅甸",
+      "income": 564389372.85,
+      "ratio": 2.2683,
+      "cost": 208061648.97,
+      "grossMargin": 63.1351
+     },
+     {
+      "name": "其他(补充)",
+      "income": 211928247.18,
+      "ratio": 0.8517,
+      "cost": 145852884.92,
+      "grossMargin": 31.1782
+     },
+     {
+      "name": "江苏",
+      "income": 2501669.37,
+      "ratio": 0.0101,
+      "cost": 802073.37,
+      "grossMargin": 67.9385
+     }
+    ]
+   }
+  ],
+  "latest": {
+   "date": "2026-06-30",
+   "label": "2026H1",
+   "byIndustry": [],
+   "byProduct": [
+    {
+     "name": "水力发电",
+     "income": 11851682896.89,
+     "ratio": 90.1448,
+     "cost": 4847142263.71,
+     "grossMargin": 59.1017
+    },
+    {
+     "name": "光伏发电",
+     "income": 980865830.1,
+     "ratio": 7.460500000000001,
+     "cost": 631310076.32,
+     "grossMargin": 35.6375
+    },
+    {
+     "name": "其他",
+     "income": 210907136.76,
+     "ratio": 1.6042,
+     "cost": 120449164.74,
+     "grossMargin": 42.89
+    },
+    {
+     "name": "风力发电",
+     "income": 103924703.48,
+     "ratio": 0.7905000000000001,
+     "cost": 29599563.97,
+     "grossMargin": 71.5183
+    }
+   ],
+   "byRegion": [
+    {
+     "name": "云南地区",
+     "income": 10489723982.86,
+     "ratio": 79.7857,
+     "cost": 4474736288.09,
+     "grossMargin": 57.341699999999996
+    },
+    {
+     "name": "四川地区",
+     "income": 1796768513.76,
+     "ratio": 13.666400000000001,
+     "cost": 924818384.87,
+     "grossMargin": 48.5288
+    },
+    {
+     "name": "柬埔寨",
+     "income": 438316896.64,
+     "ratio": 3.3339,
+     "cost": 120144660.72,
+     "grossMargin": 72.5895
+    },
+    {
+     "name": "缅甸",
+     "income": 419733011.94,
+     "ratio": 3.1925000000000003,
+     "cost": 107395634.46,
+     "grossMargin": 74.4133
+    },
+    {
+     "name": "江苏地区",
+     "income": 2838162.03,
+     "ratio": 0.021599999999999998,
+     "cost": 1406100.6,
+     "grossMargin": 50.4574
+    }
+   ]
+  }
+ },
+ "quarters": [
+  {
+   "period": "2021Q4",
+   "reportDate": "2021-12-31",
+   "noticeDate": "2022-03-03",
+   "reportName": "2021年报",
+   "revenue": 4678975438,
+   "revenueYoy": 3.3463853914823685,
+   "netProfit": 975623679.9900007,
+   "netProfitYoy": 100.09366629100754,
+   "deductNetProfit": 596480060.2299995,
+   "deductNetProfitYoy": 33.852597327398136,
+   "operatingCashFlow": 3964554416.0699997,
+   "cashInflow": 6780308679.48,
+   "epsCum": 0.32,
+   "epsTtm": 0.32,
+   "bps": 3.074170861307,
+   "roeCum": 9.4,
+   "roeAnnualized": 9.4,
+   "netMargin": 31.089991366,
+   "grossMargin": 54.6285766307,
+   "debtRatio": 58.7768791941,
+   "revenueCum": 20201630492.14,
+   "netProfitCum": 5837544928.1,
+   "costOfRevenueCum": 9165767298.09,
+   "grossMarginCalc": 54.628576630702185
+  },
+  {
+   "period": "2022Q1",
+   "reportDate": "2022-03-31",
+   "noticeDate": "2022-04-23",
+   "reportName": "2022一季报",
+   "revenue": 3940946463.48,
+   "revenueYoy": 2.722128037159305,
+   "netProfit": 741989991.03,
+   "netProfitYoy": 23.397168005923053,
+   "deductNetProfit": 740530069.61,
+   "deductNetProfitYoy": 23.02879545754769,
+   "operatingCashFlow": 2036740722.66,
+   "cashInflow": 3042153980.93,
+   "epsCum": 0.04,
+   "epsTtm": 0.32999999999999996,
+   "bps": 2.888973077878,
+   "roeCum": 1.15,
+   "roeAnnualized": 4.6,
+   "netMargin": 20.1277404451,
+   "grossMargin": 47.9081093503,
+   "debtRatio": 58.7446630759,
+   "revenueCum": 3940946463.48,
+   "netProfitCum": 741989991.03,
+   "costOfRevenueCum": 2052913522.32,
+   "grossMarginCalc": 47.908109350280235
+  },
+  {
+   "period": "2022Q2",
+   "reportDate": "2022-06-30",
+   "noticeDate": "2022-08-27",
+   "reportName": "2022中报",
+   "revenue": 7189079216.390001,
+   "revenueYoy": 19.393246895725845,
+   "netProfit": 3100406350.74,
+   "netProfitYoy": 48.163452248723196,
+   "deductNetProfit": 3182995434.19,
+   "deductNetProfitYoy": 48.02434027994301,
+   "operatingCashFlow": 6112576935.650001,
+   "cashInflow": 8156009495.01,
+   "epsCum": 0.21,
+   "epsTtm": 0.38,
+   "bps": 2.887508383541,
+   "roeCum": 5.81,
+   "roeAnnualized": 11.62,
+   "netMargin": 36.3920088814,
+   "grossMargin": 59.7476813319,
+   "debtRatio": 58.6976213889,
+   "revenueCum": 11130025679.87,
+   "netProfitCum": 3842396341.77,
+   "costOfRevenueCum": 4480093404.5,
+   "grossMarginCalc": 59.74768133192369
+  },
+  {
+   "period": "2022Q3",
+   "reportDate": "2022-09-30",
+   "noticeDate": "2022-10-28",
+   "reportName": "2022三季报",
+   "revenue": 7540416230.9,
+   "revenueYoy": 33.11005383455014,
+   "netProfit": 2529340389.14,
+   "netProfitYoy": 16.663718051308194,
+   "deductNetProfit": 2543710521.88,
+   "deductNetProfitYoy": 25.38857475416342,
+   "operatingCashFlow": 6251163795.069999,
+   "cashInflow": 9453521619.13,
+   "epsCum": 0.33,
+   "epsTtm": 0.38,
+   "bps": 3.000425712189,
+   "roeCum": 8.38,
+   "roeAnnualized": 11.173333333333334,
+   "netMargin": 37.3598469169,
+   "grossMargin": 60.0705913823,
+   "debtRatio": 57.0733862733,
+   "revenueCum": 18670441910.77,
+   "netProfitCum": 6371736730.91,
+   "costOfRevenueCum": 7454997041.28,
+   "grossMarginCalc": 60.07059138230895
+  },
+  {
+   "period": "2022Q4",
+   "reportDate": "2022-12-31",
+   "noticeDate": "2023-04-22",
+   "reportName": "2022年报",
+   "revenue": 4910556521.239998,
+   "revenueYoy": 4.94939728384182,
+   "netProfit": 862641337.9099998,
+   "netProfitYoy": -11.580524786069034,
+   "deductNetProfit": 103974562.00999928,
+   "deductNetProfitYoy": -82.56864412702963,
+   "operatingCashFlow": 3359542505.090002,
+   "cashInflow": 6172680178.990002,
+   "epsCum": 0.37,
+   "epsTtm": 0.37,
+   "bps": 3.041320418198,
+   "roeCum": 10.54,
+   "roeAnnualized": 10.54,
+   "netMargin": 33.7667951025,
+   "grossMargin": 55.711867657,
+   "debtRatio": 58.6496259981,
+   "revenueCum": 23580998432.01,
+   "netProfitCum": 7234378068.82,
+   "costOfRevenueCum": 10443583793.36,
+   "grossMarginCalc": 55.71186765703962
+  },
+  {
+   "period": "2023Q1",
+   "reportDate": "2023-03-31",
+   "noticeDate": "2023-04-22",
+   "reportName": "2023一季报",
+   "revenue": 4266876660.01,
+   "revenueYoy": 8.270353316147103,
+   "netProfit": 908654561.6,
+   "netProfitYoy": 22.46183541352669,
+   "deductNetProfit": 745366417.99,
+   "deductNetProfitYoy": 0.653092774821022,
+   "operatingCashFlow": 3128730399.59,
+   "cashInflow": 4586369095.37,
+   "epsCum": 0.04,
+   "epsTtm": 0.37,
+   "bps": 3.079935696806,
+   "roeCum": 1.26,
+   "roeAnnualized": 5.04,
+   "netMargin": 25.2274371167,
+   "grossMargin": 49.9826634997,
+   "debtRatio": 57.1299934582,
+   "revenueCum": 4266876660.01,
+   "netProfitCum": 908654561.6,
+   "costOfRevenueCum": 2134178057.09,
+   "grossMarginCalc": 49.98266349969914
+  },
+  {
+   "period": "2023Q2",
+   "reportDate": "2023-06-30",
+   "noticeDate": "2023-08-26",
+   "reportName": "2023中报",
+   "revenue": 6237281034.85,
+   "revenueYoy": -13.239500538122414,
+   "netProfit": 2495640743.02,
+   "netProfitYoy": -19.50601112578857,
+   "deductNetProfit": 2289489657.25,
+   "deductNetProfitYoy": -28.07122395911878,
+   "operatingCashFlow": 3929942801.5,
+   "cashInflow": 5580501243.56,
+   "epsCum": 0.18,
+   "epsTtm": 0.3400000000000001,
+   "bps": 3.037448700906,
+   "roeCum": 4.19,
+   "roeAnnualized": 8.38,
+   "netMargin": 35.725800858,
+   "grossMargin": 57.6906538722,
+   "debtRatio": 58.5690648391,
+   "revenueCum": 10504157694.86,
+   "netProfitCum": 3404295304.62,
+   "costOfRevenueCum": 4444240436.93,
+   "grossMarginCalc": 57.69065387218338
+  },
+  {
+   "period": "2023Q3",
+   "reportDate": "2023-09-30",
+   "noticeDate": "2023-10-28",
+   "reportName": "2023三季报",
+   "revenue": 7634118185.5,
+   "revenueYoy": 1.242662894602788,
+   "netProfit": 3299554597.92,
+   "netProfitYoy": 30.45118846348239,
+   "deductNetProfit": 3708496299.9400005,
+   "deductNetProfitYoy": 45.79081495480599,
+   "operatingCashFlow": 5757372722.379999,
+   "cashInflow": 8818935947.099998,
+   "epsCum": 0.35,
+   "epsTtm": 0.38999999999999996,
+   "bps": 2.973071733765,
+   "roeCum": 8.6,
+   "roeAnnualized": 11.466666666666667,
+   "netMargin": 39.9449628749,
+   "grossMargin": 60.5605317161,
+   "debtRatio": 64.2135502443,
+   "revenueCum": 18138275880.36,
+   "netProfitCum": 6703849902.54,
+   "costOfRevenueCum": 7153639563.08,
+   "grossMarginCalc": 60.56053171610477
+  },
+  {
+   "period": "2023Q4",
+   "reportDate": "2023-12-31",
+   "noticeDate": "2024-04-27",
+   "reportName": "2023年报",
+   "revenue": 5323055740.809998,
+   "revenueYoy": 8.40025397907113,
+   "netProfit": 934224808.46,
+   "netProfitYoy": 8.298172995445826,
+   "deductNetProfit": 376395082.92999935,
+   "deductNetProfitYoy": 262.00689443039084,
+   "operatingCashFlow": 4246525430.6000004,
+   "cashInflow": 7184984407.550003,
+   "epsCum": 0.4,
+   "epsTtm": 0.4,
+   "bps": 3.018281126174,
+   "roeCum": 10.5,
+   "roeAnnualized": 10.5,
+   "netMargin": 35.1350774069,
+   "grossMargin": 56.3637510473,
+   "debtRatio": 63.7760655337,
+   "revenueCum": 23461331621.17,
+   "netProfitCum": 7638074711,
+   "costOfRevenueCum": 10237645073.83,
+   "grossMarginCalc": 56.36375104730966
+  },
+  {
+   "period": "2024Q1",
+   "reportDate": "2024-03-31",
+   "noticeDate": "2024-04-27",
+   "reportName": "2024一季报",
+   "revenue": 4419724585.09,
+   "revenueYoy": 3.5821969383957235,
+   "netProfit": 1065441947.78,
+   "netProfitYoy": 17.254894522723973,
+   "deductNetProfit": 1067654616.21,
+   "deductNetProfitYoy": 43.23889438017637,
+   "operatingCashFlow": 3085611587.23,
+   "cashInflow": 4526569971.07,
+   "epsCum": 0.05,
+   "epsTtm": 0.41000000000000003,
+   "bps": 3.073382310848,
+   "roeCum": 1.57,
+   "roeAnnualized": 6.28,
+   "netMargin": 28.7173346233,
+   "grossMargin": 51.721222121,
+   "debtRatio": 63.4290906363,
+   "revenueCum": 4419724585.09,
+   "netProfitCum": 1065441947.78,
+   "costOfRevenueCum": 2133789015.3,
+   "grossMarginCalc": 51.72122212098089
+  },
+  {
+   "period": "2024Q2",
+   "reportDate": "2024-06-30",
+   "noticeDate": "2024-08-28",
+   "reportName": "2024中报",
+   "revenue": 7460711519.200001,
+   "revenueYoy": 19.614804552083527,
+   "netProfit": 3103935620.2700005,
+   "netProfitYoy": 24.374296619067724,
+   "deductNetProfit": 3102734875.18,
+   "deductNetProfitYoy": 35.520807676712636,
+   "operatingCashFlow": 4450118383.719999,
+   "cashInflow": 6469060268.76,
+   "epsCum": 0.22,
+   "epsTtm": 0.44,
+   "bps": 3.061381261059,
+   "roeCum": 5.97,
+   "roeAnnualized": 11.94,
+   "netMargin": 38.7677891768,
+   "grossMargin": 59.0294815112,
+   "debtRatio": 64.3164019002,
+   "revenueCum": 11880436104.29,
+   "netProfitCum": 4169377568.05,
+   "costOfRevenueCum": 4867476270.66,
+   "grossMarginCalc": 59.0294815111849
+  },
+  {
+   "period": "2024Q3",
+   "reportDate": "2024-09-30",
+   "noticeDate": "2024-10-30",
+   "reportName": "2024三季报",
+   "revenue": 7537196021.049999,
+   "revenueYoy": -1.2695921401124184,
+   "netProfit": 3056312901.7299995,
+   "netProfitYoy": -7.371955485850642,
+   "deductNetProfit": 3049802290.0800004,
+   "deductNetProfitYoy": -17.76175453837333,
+   "operatingCashFlow": 6809939071.37,
+   "cashInflow": 9893146334.26,
+   "epsCum": 0.38,
+   "epsTtm": 0.43000000000000005,
+   "bps": 3.221844197895,
+   "roeCum": 9.86,
+   "roeAnnualized": 13.146666666666667,
+   "netMargin": 40.0347757219,
+   "grossMargin": 59.82573564,
+   "debtRatio": 61.936940103,
+   "revenueCum": 19417632125.34,
+   "netProfitCum": 7225690469.78,
+   "costOfRevenueCum": 7800890862.48,
+   "grossMarginCalc": 59.82573564003285
+  },
+  {
+   "period": "2024Q4",
+   "reportDate": "2024-12-31",
+   "noticeDate": "2025-04-25",
+   "reportName": "2024年报",
+   "revenue": 5463974727.32,
+   "revenueYoy": 2.647332535513874,
+   "netProfit": 1071338497.2800007,
+   "netProfitYoy": 14.676733863021937,
+   "deductNetProfit": 1083505250.5099993,
+   "deductNetProfitYoy": 187.86381641215698,
+   "operatingCashFlow": 3208132977.420002,
+   "cashInflow": 6919937114.209999,
+   "epsCum": 0.44,
+   "epsTtm": 0.44,
+   "bps": 3.28356390148,
+   "roeCum": 11.85,
+   "roeAnnualized": 11.85,
+   "netMargin": 35.8165416086,
+   "grossMargin": 56.1283364489,
+   "debtRatio": 63.1100352921,
+   "revenueCum": 24881606852.66,
+   "netProfitCum": 8297028967.06,
+   "costOfRevenueCum": 10915974844.5,
+   "grossMarginCalc": 56.12833644892588
+  },
+  {
+   "period": "2025Q1",
+   "reportDate": "2025-03-31",
+   "noticeDate": "2025-04-25",
+   "reportName": "2025一季报",
+   "revenue": 5384785431.51,
+   "revenueYoy": 21.835316383189255,
+   "netProfit": 1508225430.7,
+   "netProfitYoy": 41.558668104123605,
+   "deductNetProfit": 1520617638.7,
+   "deductNetProfitYoy": 42.42598829366232,
+   "operatingCashFlow": 3016916379.46,
+   "cashInflow": 4757635443,
+   "epsCum": 0.08,
+   "epsTtm": 0.47000000000000003,
+   "bps": 3.362122314448,
+   "roeCum": 2.03,
+   "roeAnnualized": 8.12,
+   "netMargin": 32.3131085222,
+   "grossMargin": 54.8763822591,
+   "debtRatio": 62.6437823837,
+   "revenueCum": 5384785431.51,
+   "netProfitCum": 1508225430.7,
+   "costOfRevenueCum": 2429809994.28,
+   "grossMarginCalc": 54.876382259141685
+  },
+  {
+   "period": "2025Q2",
+   "reportDate": "2025-06-30",
+   "noticeDate": "2025-08-29",
+   "reportName": "2025中报",
+   "revenue": 7574118207.65,
+   "revenueYoy": 1.5200519167394273,
+   "netProfit": 3100777837.37,
+   "netProfitYoy": -0.10173480659131351,
+   "deductNetProfit": 3104717254.2799997,
+   "deductNetProfitYoy": 0.06389134681979235,
+   "operatingCashFlow": 5596387133.7699995,
+   "cashInflow": 7581544716.52,
+   "epsCum": 0.25,
+   "epsTtm": 0.47,
+   "bps": 3.334349682896,
+   "roeCum": 7.22,
+   "roeAnnualized": 14.44,
+   "netMargin": 39.1880474781,
+   "grossMargin": 59.9977595898,
+   "debtRatio": 63.3600575279,
+   "revenueCum": 12958903639.16,
+   "netProfitCum": 4609003268.07,
+   "costOfRevenueCum": 5183851788.26,
+   "grossMarginCalc": 59.997759589822685
+  },
+  {
+   "period": "2025Q3",
+   "reportDate": "2025-09-30",
+   "noticeDate": "2025-10-31",
+   "reportName": "2025三季报",
+   "revenue": 7681837448.049999,
+   "revenueYoy": 1.919034964674438,
+   "netProfit": 2930396516.17,
+   "netProfitYoy": -4.1198787430673605,
+   "deductNetProfit": 2928258950.160001,
+   "deductNetProfitYoy": -3.985285876246468,
+   "operatingCashFlow": 6196014367.640001,
+   "cashInflow": 9128443144.880001,
+   "epsCum": 0.4,
+   "epsTtm": 0.4600000000000001,
+   "bps": 3.687400199448,
+   "roeCum": 11.62,
+   "roeAnnualized": 15.493333333333332,
+   "netMargin": 39.5237660905,
+   "grossMargin": 60.6750591481,
+   "debtRatio": 61.2821448937,
+   "revenueCum": 20640741087.21,
+   "netProfitCum": 7539399784.24,
+   "costOfRevenueCum": 8116959223.94,
+   "grossMarginCalc": 60.6750591480959
+  },
+  {
+   "period": "2025Q4",
+   "reportDate": "2025-12-31",
+   "noticeDate": "2026-04-29",
+   "reportName": "2025年报",
+   "revenue": 5954589616.740002,
+   "revenueYoy": 8.979084163162693,
+   "netProfit": 964738437.5799999,
+   "netProfitYoy": -9.950175408672933,
+   "deductNetProfit": 970040476.0999994,
+   "deductNetProfitYoy": -10.47200965169229,
+   "operatingCashFlow": 4239288344.08,
+   "cashInflow": 7724309058.809998,
+   "epsCum": 0.45,
+   "epsTtm": 0.45,
+   "bps": 3.72833224563,
+   "roeCum": 12.93,
+   "roeAnnualized": 12.93,
+   "netMargin": 34.6575590433,
+   "grossMargin": 56.9802536241,
+   "debtRatio": 61.1344654068,
+   "revenueCum": 26595330703.95,
+   "netProfitCum": 8504138221.82,
+   "costOfRevenueCum": 11441243816.68,
+   "grossMarginCalc": 56.98025362406673
+  },
+  {
+   "period": "2026Q1",
+   "reportDate": "2026-03-31",
+   "noticeDate": "2026-04-29",
+   "reportName": "2026一季报",
+   "revenue": 5762822634.53,
+   "revenueYoy": 7.020469205845226,
+   "netProfit": 1543259523.33,
+   "netProfitYoy": 2.3228684463793847,
+   "deductNetProfit": 1540823154.93,
+   "deductNetProfitYoy": 1.3287703440868956,
+   "operatingCashFlow": 3753111950.54,
+   "cashInflow": 6054664647.36,
+   "epsCum": 0.08,
+   "epsTtm": 0.45,
+   "bps": 3.808245572679,
+   "roeCum": 2.1,
+   "roeAnnualized": 8.4,
+   "netMargin": 30.7357688588,
+   "grossMargin": 51.9886393246,
+   "debtRatio": 60.0391451956,
+   "revenueCum": 5762822634.53,
+   "netProfitCum": 1543259523.33,
+   "costOfRevenueCum": 2766809560.15,
+   "grossMarginCalc": 51.98863932456159
+  },
+  {
+   "period": "2026Q2",
+   "reportDate": "2026-06-30",
+   "noticeDate": "2026-08-26",
+   "reportName": "2026中报",
+   "revenue": 7384557932.7,
+   "revenueYoy": -2.5027372131390875,
+   "netProfit": 2833031071.17,
+   "netProfitYoy": -8.634825848313458,
+   "deductNetProfit": 2793214239.2299995,
+   "deductNetProfitYoy": -10.033216861232003,
+   "operatingCashFlow": 5334255755.849999,
+   "cashInflow": 7465674456.160001,
+   "epsCum": 0.23,
+   "epsTtm": 0.43000000000000005,
+   "bps": 3.753267246428,
+   "roeCum": 5.91,
+   "roeAnnualized": 11.82,
+   "netMargin": 37.0962084647,
+   "grossMargin": 57.1891827428,
+   "debtRatio": 60.1577922024,
+   "revenueCum": 13147380567.23,
+   "netProfitCum": 4376290594.5,
+   "costOfRevenueCum": 5628501068.74,
+   "grossMarginCalc": 57.189182742841524
+  },
+  {
+   "period": "2026Q3",
+   "reportDate": "2026-09-30",
+   "noticeDate": "2026-10-26",
+   "reportName": "2026三季报",
+   "revenue": 7958144297.810001,
+   "revenueYoy": 3.596884881105385,
+   "netProfit": 3177528033.87,
+   "netProfitYoy": 8.43338150097852,
+   "deductNetProfit": 3198262171.91,
+   "deductNetProfitYoy": 9.22060604425869,
+   "operatingCashFlow": 6582464465.450001,
+   "cashInflow": 9513473213.02,
+   "epsCum": 0.39,
+   "epsTtm": 0.44000000000000006,
+   "bps": 3.920572490539,
+   "roeCum": 10.19,
+   "roeAnnualized": 13.586666666666666,
+   "netMargin": 38.8243599889,
+   "grossMargin": 58.8341589657,
+   "debtRatio": 58.8466289972,
+   "revenueCum": 21105524865.04,
+   "netProfitCum": 7553818628.37,
+   "costOfRevenueCum": 8688266815.39,
+   "grossMarginCalc": 58.834158965733295
+  }
+ ],
+ "annual": [
+  {
+   "year": "2021",
+   "reportDate": "2021-12-31",
+   "revenue": 20201630492.14,
+   "revenueYoy": 4.925139304328,
+   "netProfit": 5837544928.1,
+   "netProfitYoy": 20.745393284906,
+   "deductNetProfit": 5377377181.91,
+   "operatingCashFlow": 16493973143.36,
+   "eps": 0.32,
+   "bps": 3.074170861307,
+   "roe": 9.4,
+   "grossMargin": 54.6285766307,
+   "netMargin": 31.089991366,
+   "debtRatio": 58.7768791941
+  },
+  {
+   "year": "2022",
+   "reportDate": "2022-12-31",
+   "revenue": 23580998432.01,
+   "revenueYoy": 16.728193999909,
+   "netProfit": 7234378068.82,
+   "netProfitYoy": 23.928434948674,
+   "deductNetProfit": 6571210587.69,
+   "operatingCashFlow": 17760023958.47,
+   "eps": 0.37,
+   "bps": 3.041320418198,
+   "roe": 10.54,
+   "grossMargin": 55.711867657,
+   "netMargin": 33.7667951025,
+   "debtRatio": 58.6496259981
+  },
+  {
+   "year": "2023",
+   "reportDate": "2023-12-31",
+   "revenue": 23461331621.17,
+   "revenueYoy": -0.507471348955,
+   "netProfit": 7638074711,
+   "netProfitYoy": 5.580253593877,
+   "deductNetProfit": 7119747458.11,
+   "operatingCashFlow": 17062571354.07,
+   "eps": 0.4,
+   "bps": 3.018281126174,
+   "roe": 10.5,
+   "grossMargin": 56.3637510473,
+   "netMargin": 35.1350774069,
+   "debtRatio": 63.7760655337
+  },
+  {
+   "year": "2024",
+   "reportDate": "2024-12-31",
+   "revenue": 24881606852.66,
+   "revenueYoy": 6.0536855044,
+   "netProfit": 8297028967.06,
+   "netProfitYoy": 8.627229779659,
+   "deductNetProfit": 8303697031.98,
+   "operatingCashFlow": 17553802019.74,
+   "eps": 0.44,
+   "bps": 3.28356390148,
+   "roe": 11.85,
+   "grossMargin": 56.1283364489,
+   "netMargin": 35.8165416086,
+   "debtRatio": 63.1100352921
+  },
+  {
+   "year": "2025",
+   "reportDate": "2025-12-31",
+   "revenue": 26595330703.95,
+   "revenueYoy": 6.887512777764,
+   "netProfit": 8504138221.82,
+   "netProfitYoy": 2.496185750131,
+   "deductNetProfit": 8523634319.24,
+   "operatingCashFlow": 19048606224.95,
+   "eps": 0.45,
+   "bps": 3.72833224563,
+   "roe": 12.93,
+   "grossMargin": 56.9802536241,
+   "netMargin": 34.6575590433,
+   "debtRatio": 61.1344654068
+  }
+ ],
+ "ttm": {
+  "periodEnd": "2026-09-30",
+  "revenue": 27060114481.780003,
+  "netProfit": 8518557065.95,
+  "deductNetProfit": 8502340042.169999,
+  "operatingCashFlow": 19909120515.92,
+  "cashInflow": 30758121375.35,
+  "eps": 0.44000000000000006,
+  "netMargin": 31.480122050797966,
+  "cashToRevenue": 1.136658952276788,
+  "roeAnnualized": 13.586666666666666,
+  "revenueYoy": 1.7476142071847636,
+  "netProfitYoy": 0.1695509145536241
+ },
+ "balance": {
+  "reportDate": "2026-09-30",
+  "totalAssets": 232858558723.54,
+  "totalLiabilities": 137029412140.22,
+  "totalEquity": 95829146583.32,
+  "parentEquity": 89261555612.63,
+  "monetaryFunds": 4733521826.37,
+  "interestBearingDebt": 115426222170.02,
+  "debtRatio": 58.8466289972,
+  "assetBreakdown": [
+   {
+    "name": "货币资金",
+    "value": 4733521826.37
+   },
+   {
+    "name": "应收账款",
+    "value": 3318103129.03
+   },
+   {
+    "name": "存货",
+    "value": 53690438.64
+   },
+   {
+    "name": "固定资产",
+    "value": 175023896270.93
+   },
+   {
+    "name": "其他资产",
+    "value": 49729347058.57001
+   }
+  ],
+  "liabilityBreakdown": [
+   {
+    "name": "有息负债(借款+债券)",
+    "value": 115426222170.02
+   },
+   {
+    "name": "应付账款及票据",
+    "value": 541083411.04
+   },
+   {
+    "name": "合同负债/预收",
+    "value": 11674346.05
+   },
+   {
+    "name": "其他负债",
+    "value": 21603189970.199997
+   }
+  ]
+ },
+ "dividend": {
+  "ttmDps": 0.205,
+  "ttmYield": 1.7718236819360416,
+  "ttmEvents": [
+   {
+    "noticeDate": "2026-06-23",
+    "exDate": "2026-06-29",
+    "plan": "10派2.05元",
+    "progress": "实施方案",
+    "dps": 0.205
+   }
+  ],
+  "events": [
+   {
+    "noticeDate": "2026-08-26",
+    "exDate": null,
+    "plan": "不分配不转增",
+    "progress": "董事会预案",
+    "dps": null
+   },
+   {
+    "noticeDate": "2026-06-23",
+    "exDate": "2026-06-29",
+    "plan": "10派2.05元",
+    "progress": "实施方案",
+    "dps": 0.205
+   },
+   {
+    "noticeDate": "2025-08-29",
+    "exDate": null,
+    "plan": "不分配不转增",
+    "progress": "董事会预案",
+    "dps": null
+   },
+   {
+    "noticeDate": "2025-06-11",
+    "exDate": "2025-06-19",
+    "plan": "10派2元",
+    "progress": "实施方案",
+    "dps": 0.2
+   },
+   {
+    "noticeDate": "2024-08-28",
+    "exDate": null,
+    "plan": "不分配不转增",
+    "progress": "董事会预案",
+    "dps": null
+   },
+   {
+    "noticeDate": "2024-06-12",
+    "exDate": "2024-06-19",
+    "plan": "10派1.8元",
+    "progress": "实施方案",
+    "dps": 0.18
+   },
+   {
+    "noticeDate": "2023-08-26",
+    "exDate": null,
+    "plan": "不分配不转增",
+    "progress": "董事会预案",
+    "dps": null
+   },
+   {
+    "noticeDate": "2023-06-13",
+    "exDate": "2023-06-19",
+    "plan": "10派1.75元",
+    "progress": "实施方案",
+    "dps": 0.175
+   },
+   {
+    "noticeDate": "2022-08-27",
+    "exDate": null,
+    "plan": "不分配不转增",
+    "progress": "董事会预案",
+    "dps": null
+   },
+   {
+    "noticeDate": "2022-06-14",
+    "exDate": "2022-06-20",
+    "plan": "10派1.7元",
+    "progress": "实施方案",
+    "dps": 0.16999999999999998
+   }
+  ],
+  "annual": [
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2026",
+    "TOTAL_DIVIDEND": 0,
+    "SEO_NUM": 0,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   },
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2025",
+    "TOTAL_DIVIDEND": 3819374322.69,
+    "SEO_NUM": 631094257,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   },
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2024",
+    "TOTAL_DIVIDEND": 3600000000,
+    "SEO_NUM": 0,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   },
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2023",
+    "TOTAL_DIVIDEND": 3240000000,
+    "SEO_NUM": 0,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   },
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2022",
+    "TOTAL_DIVIDEND": 3150000000,
+    "SEO_NUM": 0,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   },
+   {
+    "SECUCODE": "600025.SH",
+    "SECURITY_CODE": "600025",
+    "SECURITY_NAME_ABBR": "华能水电",
+    "STATISTICS_YEAR": "2021",
+    "TOTAL_DIVIDEND": 3060000000,
+    "SEO_NUM": 0,
+    "ALLOTMENT_NUM": 0,
+    "IPO_NUM": 0
+   }
+  ]
+ },
+ "valuation": {
+  "priceDate": "2026-12-22",
+  "monthly": [
+   {
+    "date": "2021-12-31",
+    "close": 6.59,
+    "peTtm": 21.96666666666666,
+    "pb": 2.359151414874545,
+    "marketCap": 122778911153.63,
+    "revenueTtm": 20050123934.910004,
+    "netProfitTtm": 5349504737.419999
+   },
+   {
+    "date": "2022-01-28",
+    "close": 5.94,
+    "peTtm": 19.799999999999997,
+    "pb": 2.1264581797199997,
+    "marketCap": 110668699886.58,
+    "revenueTtm": 20050123934.910004,
+    "netProfitTtm": 5349504737.419999
+   },
+   {
+    "date": "2022-02-28",
+    "close": 6.16,
+    "peTtm": 20.53333333333333,
+    "pb": 2.20521589008,
+    "marketCap": 114767540623.12,
+    "revenueTtm": 20050123934.910004,
+    "netProfitTtm": 5349504737.419999
+   },
+   {
+    "date": "2022-03-31",
+    "close": 5.82,
+    "peTtm": 18.1875,
+    "pb": 1.8931934048472492,
+    "marketCap": 108432968575.74,
+    "revenueTtm": 20201630492.14,
+    "netProfitTtm": 5837544928.1
+   },
+   {
+    "date": "2022-04-29",
+    "close": 6.14,
+    "peTtm": 18.60606060606061,
+    "pb": 2.1253226785034407,
+    "marketCap": 114394918737.98,
+    "revenueTtm": 20306065252.85,
+    "netProfitTtm": 5978232633.9800005
+   },
+   {
+    "date": "2022-05-31",
+    "close": 7.1,
+    "peTtm": 21.515151515151516,
+    "pb": 2.457620686868799,
+    "marketCap": 132280769224.7,
+    "revenueTtm": 20306065252.85,
+    "netProfitTtm": 5978232633.9800005
+   },
+   {
+    "date": "2022-06-30",
+    "close": 6.99,
+    "peTtm": 21.181818181818183,
+    "pb": 2.4195448734102687,
+    "marketCap": 130231348856.43001,
+    "revenueTtm": 20306065252.85,
+    "netProfitTtm": 5978232633.9800005
+   },
+   {
+    "date": "2022-07-29",
+    "close": 7.07,
+    "peTtm": 21.42424242424243,
+    "pb": 2.447236374107382,
+    "marketCap": 131721836396.99,
+    "revenueTtm": 20306065252.85,
+    "netProfitTtm": 5978232633.9800005
+   },
+   {
+    "date": "2022-08-31",
+    "close": 7.27,
+    "peTtm": 19.13157894736842,
+    "pb": 2.51774160776104,
+    "marketCap": 135448055248.39,
+    "revenueTtm": 21473799541.190002,
+    "netProfitTtm": 6986080864.830001
+   },
+   {
+    "date": "2022-09-30",
+    "close": 6.88,
+    "peTtm": 18.105263157894736,
+    "pb": 2.3826770648412596,
+    "marketCap": 128181928488.16,
+    "revenueTtm": 21473799541.190002,
+    "netProfitTtm": 6986080864.830001
+   },
+   {
+    "date": "2022-10-31",
+    "close": 6.37,
+    "peTtm": 16.763157894736842,
+    "pb": 2.1230320664572235,
+    "marketCap": 118680070417.09,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2022-11-30",
+    "close": 6.75,
+    "peTtm": 17.763157894736842,
+    "pb": 2.2496807611595386,
+    "marketCap": 125759886234.75,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2022-12-30",
+    "close": 6.6,
+    "peTtm": 17.36842105263158,
+    "pb": 2.199687855355993,
+    "marketCap": 122965222096.2,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2023-01-31",
+    "close": 6.68,
+    "peTtm": 17.57894736842105,
+    "pb": 2.226350738451217,
+    "marketCap": 124455709636.76,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2023-02-28",
+    "close": 7.1,
+    "peTtm": 18.684210526315788,
+    "pb": 2.366330874701144,
+    "marketCap": 132280769224.7,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2023-03-31",
+    "close": 7.07,
+    "peTtm": 18.605263157894736,
+    "pb": 2.356332293540435,
+    "marketCap": 131721836396.99,
+    "revenueTtm": 23349417348.770004,
+    "netProfitTtm": 7347360410.900001
+   },
+   {
+    "date": "2023-04-28",
+    "close": 6.95,
+    "peTtm": 18.783783783783786,
+    "pb": 2.25654061778218,
+    "marketCap": 129486105086.15001,
+    "revenueTtm": 23906928628.539997,
+    "netProfitTtm": 7401042639.39
+   },
+   {
+    "date": "2023-05-31",
+    "close": 7.5,
+    "peTtm": 20.27027027027027,
+    "pb": 2.4351157745850864,
+    "marketCap": 139733206927.5,
+    "revenueTtm": 23906928628.539997,
+    "netProfitTtm": 7401042639.39
+   },
+   {
+    "date": "2023-06-30",
+    "close": 7.13,
+    "peTtm": 19.27027027027027,
+    "pb": 2.314983396372222,
+    "marketCap": 132839702052.41,
+    "revenueTtm": 23906928628.539997,
+    "netProfitTtm": 7401042639.39
+   },
+   {
+    "date": "2023-07-31",
+    "close": 7.02,
+    "peTtm": 18.972972972972972,
+    "pb": 2.2792683650116405,
+    "marketCap": 130790281684.14,
+    "revenueTtm": 23906928628.539997,
+    "netProfitTtm": 7401042639.39
+   },
+   {
+    "date": "2023-08-31",
+    "close": 7.25,
+    "peTtm": 21.3235294117647,
+    "pb": 2.386871586617247,
+    "marketCap": 135075433363.25,
+    "revenueTtm": 22955130447,
+    "netProfitTtm": 6796277031.669998
+   },
+   {
+    "date": "2023-09-28",
+    "close": 7.42,
+    "peTtm": 21.8235294117647,
+    "pb": 2.4428396100275824,
+    "marketCap": 138242719386.94,
+    "revenueTtm": 22955130447,
+    "netProfitTtm": 6796277031.669998
+   },
+   {
+    "date": "2023-10-31",
+    "close": 7.68,
+    "peTtm": 19.692307692307693,
+    "pb": 2.583186914993908,
+    "marketCap": 143086803893.76,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2023-11-30",
+    "close": 8.34,
+    "peTtm": 21.384615384615387,
+    "pb": 2.805179540501197,
+    "marketCap": 155383326103.38,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2023-12-29",
+    "close": 8.63,
+    "peTtm": 22.12820512820513,
+    "pb": 2.9027217547392485,
+    "marketCap": 160786343437.91,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2024-01-31",
+    "close": 8.74,
+    "peTtm": 22.410256410256412,
+    "pb": 2.93972052565713,
+    "marketCap": 162835763806.18,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2024-02-29",
+    "close": 9.28,
+    "peTtm": 23.794871794871796,
+    "pb": 3.121350855617639,
+    "marketCap": 172896554704.96,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2024-03-29",
+    "close": 9.58,
+    "peTtm": 24.564102564102566,
+    "pb": 3.2222565944845885,
+    "marketCap": 178485882982.06,
+    "revenueTtm": 23048832401.599995,
+    "netProfitTtm": 7566491240.450001
+   },
+   {
+    "date": "2024-04-30",
+    "close": 9.56,
+    "peTtm": 23.317073170731707,
+    "pb": 3.110579496165002,
+    "marketCap": 178113261096.92,
+    "revenueTtm": 23614179546.25,
+    "netProfitTtm": 7794862097.18
+   },
+   {
+    "date": "2024-05-31",
+    "close": 9.89,
+    "peTtm": 24.121951219512194,
+    "pb": 3.217953056179066,
+    "marketCap": 184261522201.73,
+    "revenueTtm": 23614179546.25,
+    "netProfitTtm": 7794862097.18
+   },
+   {
+    "date": "2024-06-28",
+    "close": 10.78,
+    "peTtm": 26.292682926829265,
+    "pb": 3.507536293792753,
+    "marketCap": 200843196090.46,
+    "revenueTtm": 23614179546.25,
+    "netProfitTtm": 7794862097.18
+   },
+   {
+    "date": "2024-07-31",
+    "close": 11.44,
+    "peTtm": 27.90243902439024,
+    "pb": 3.7222834138208807,
+    "marketCap": 213139718300.08,
+    "revenueTtm": 23614179546.25,
+    "netProfitTtm": 7794862097.18
+   },
+   {
+    "date": "2024-08-30",
+    "close": 10.99,
+    "peTtm": 24.977272727272727,
+    "pb": 3.5898828217816665,
+    "marketCap": 204755725884.43,
+    "revenueTtm": 24837610030.6,
+    "netProfitTtm": 8403156974.429999
+   },
+   {
+    "date": "2024-09-30",
+    "close": 11.55,
+    "peTtm": 26.25,
+    "pb": 3.7728067872227706,
+    "marketCap": 215189138668.35,
+    "revenueTtm": 24837610030.6,
+    "netProfitTtm": 8403156974.429999
+   },
+   {
+    "date": "2024-10-31",
+    "close": 9.73,
+    "peTtm": 22.627906976744185,
+    "pb": 3.020009473567071,
+    "marketCap": 181280547120.61002,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2024-11-29",
+    "close": 9.3,
+    "peTtm": 21.627906976744185,
+    "pb": 2.8865455399973032,
+    "marketCap": 173269176590.1,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2024-12-31",
+    "close": 9.51,
+    "peTtm": 22.11627906976744,
+    "pb": 2.951725600577887,
+    "marketCap": 177181706384.07,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2025-01-27",
+    "close": 9.04,
+    "peTtm": 21.023255813953483,
+    "pb": 2.805846417373722,
+    "marketCap": 168425092083.28,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2025-02-28",
+    "close": 8.63,
+    "peTtm": 20.069767441860463,
+    "pb": 2.6785901086211537,
+    "marketCap": 160786343437.91,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2025-03-31",
+    "close": 9.16,
+    "peTtm": 21.302325581395348,
+    "pb": 2.8430921662769135,
+    "marketCap": 170660823394.12,
+    "revenueTtm": 24740687866.149994,
+    "netProfitTtm": 8159915278.239999
+   },
+   {
+    "date": "2025-04-30",
+    "close": 9.55,
+    "peTtm": 20.319148936170212,
+    "pb": 2.840467748291287,
+    "marketCap": 177926950154.35,
+    "revenueTtm": 25846667699.079998,
+    "netProfitTtm": 8739812449.98
+   },
+   {
+    "date": "2025-05-30",
+    "close": 10.07,
+    "peTtm": 21.425531914893618,
+    "pb": 2.995131960763692,
+    "marketCap": 187615119167.99,
+    "revenueTtm": 25846667699.079998,
+    "netProfitTtm": 8739812449.98
+   },
+   {
+    "date": "2025-06-30",
+    "close": 9.55,
+    "peTtm": 20.319148936170212,
+    "pb": 2.840467748291287,
+    "marketCap": 177926950154.35,
+    "revenueTtm": 25846667699.079998,
+    "netProfitTtm": 8739812449.98
+   },
+   {
+    "date": "2025-07-31",
+    "close": 9.29,
+    "peTtm": 19.765957446808507,
+    "pb": 2.763135642055084,
+    "marketCap": 173082865647.53,
+    "revenueTtm": 25846667699.079998,
+    "netProfitTtm": 8739812449.98
+   },
+   {
+    "date": "2025-08-29",
+    "close": 9.12,
+    "peTtm": 19.404255319148934,
+    "pb": 2.7351660345590862,
+    "marketCap": 169915579623.84,
+    "revenueTtm": 25960074387.53,
+    "netProfitTtm": 8736654667.080002
+   },
+   {
+    "date": "2025-09-30",
+    "close": 9.45,
+    "peTtm": 20.106382978723403,
+    "pb": 2.8341358581780005,
+    "marketCap": 176063840728.65,
+    "revenueTtm": 25960074387.53,
+    "netProfitTtm": 8736654667.080002
+   },
+   {
+    "date": "2025-10-31",
+    "close": 9.84,
+    "peTtm": 21.391304347826082,
+    "pb": 2.6685467993067413,
+    "marketCap": 183329967488.88,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2025-11-28",
+    "close": 9.47,
+    "peTtm": 20.58695652173913,
+    "pb": 2.5682051005523214,
+    "marketCap": 176436462613.79,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2025-12-31",
+    "close": 9.08,
+    "peTtm": 19.739130434782606,
+    "pb": 2.462439526189554,
+    "marketCap": 169170335853.56,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2026-01-30",
+    "close": 9.08,
+    "peTtm": 19.739130434782606,
+    "pb": 2.462439526189554,
+    "marketCap": 169170335853.56,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2026-02-27",
+    "close": 9.37,
+    "peTtm": 20.369565217391298,
+    "pb": 2.541085722510586,
+    "marketCap": 174573353188.09,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2026-03-31",
+    "close": 9.91,
+    "peTtm": 21.543478260869563,
+    "pb": 2.687530363935956,
+    "marketCap": 184634144086.87,
+    "revenueTtm": 26104715814.529995,
+    "netProfitTtm": 8610738281.52
+   },
+   {
+    "date": "2026-04-30",
+    "close": 9.51,
+    "peTtm": 21.133333333333333,
+    "pb": 2.4972129077563574,
+    "marketCap": 177181706384.07,
+    "revenueTtm": 26973367906.97,
+    "netProfitTtm": 8539172314.45
+   },
+   {
+    "date": "2026-05-29",
+    "close": 9.9,
+    "peTtm": 22,
+    "pb": 2.5996222699040943,
+    "marketCap": 184447833144.30002,
+    "revenueTtm": 26973367906.97,
+    "netProfitTtm": 8539172314.45
+   },
+   {
+    "date": "2026-06-30",
+    "close": 8.89,
+    "peTtm": 19.755555555555556,
+    "pb": 2.3344082807522626,
+    "marketCap": 165630427944.73,
+    "revenueTtm": 26973367906.97,
+    "netProfitTtm": 8539172314.45
+   },
+   {
+    "date": "2026-07-31",
+    "close": 10.12,
+    "peTtm": 22.488888888888887,
+    "pb": 2.6573916536797406,
+    "marketCap": 188546673880.84,
+    "revenueTtm": 26973367906.97,
+    "netProfitTtm": 8539172314.45
+   },
+   {
+    "date": "2026-08-31",
+    "close": 9.55,
+    "peTtm": 22.209302325581394,
+    "pb": 2.544449774816535,
+    "marketCap": 177926950154.35,
+    "revenueTtm": 26783807632.02,
+    "netProfitTtm": 8271425548.25
+   },
+   {
+    "date": "2026-09-30",
+    "close": 9.89,
+    "peTtm": 23,
+    "pb": 2.6350375154906316,
+    "marketCap": 184261522201.73,
+    "revenueTtm": 26783807632.02,
+    "netProfitTtm": 8271425548.25
+   },
+   {
+    "date": "2026-10-30",
+    "close": 10.69,
+    "peTtm": 24.29545454545454,
+    "pb": 2.72664260788361,
+    "marketCap": 199166397607.33,
+    "revenueTtm": 27060114481.780006,
+    "netProfitTtm": 8518557065.949999
+   },
+   {
+    "date": "2026-11-30",
+    "close": 11.36,
+    "peTtm": 25.818181818181813,
+    "pb": 2.897536017358074,
+    "marketCap": 211649230759.52,
+    "revenueTtm": 27060114481.780006,
+    "netProfitTtm": 8518557065.949999
+   },
+   {
+    "date": "2026-12-22",
+    "close": 11.57,
+    "peTtm": 26.295454545454543,
+    "pb": 2.951099623312757,
+    "marketCap": 215561760553.49,
+    "revenueTtm": 27060114481.780006,
+    "netProfitTtm": 8518557065.949999
+   }
+  ],
+  "stats": {
+   "pe": {
+    "min": 16.763,
+    "p10": 18.605,
+    "p25": 19.739,
+    "median": 21.182,
+    "mean": 21.229,
+    "p75": 22.209,
+    "p90": 24.564,
+    "max": 27.902,
+    "count": 61
+   },
+   "pb": {
+    "min": 1.893,
+    "p10": 2.226,
+    "p25": 2.383,
+    "median": 2.6,
+    "mean": 2.664,
+    "p75": 2.887,
+    "p90": 3.121,
+    "max": 3.773,
+    "count": 61
+   },
+   "current": {
+    "price": 11.57,
+    "epsTtm": 0.44000000000000006,
+    "bps": 3.920572490539,
+    "peTtm": 26.295454545454543,
+    "pb": 2.951099623312757,
+    "marketCap": 215561760553.49,
+    "ttmDps": 0.205,
+    "dividendYield": 1.7718236819360416
+   },
+   "pbPercentileNow": 81.9672131147541,
+   "pePercentileNow": 98.36065573770492
+  }
+ }
+}

@@ -56,22 +56,26 @@ function comboBarLine({ width = 700, height = 250, labels, bars, line, unit = "�
   const x0 = L, x1 = width - R, y0 = T, y1 = height - B;
   const vals = [...bars.values, ...line.values].filter((v) => v != null);
   const max = Math.max(...vals, 1);
-  const { hi, step } = niceScale(0, max, 4);
-  const y = (v) => y1 - (v / hi) * (y1 - y0);
+  const min = Math.min(0, ...vals);
+  const { lo, hi, step } = niceScale(min, max, 4);
+  const y = (v) => y1 - ((v - lo) / (hi - lo || 1)) * (y1 - y0);
+  const yZero = y(0);
   const n = labels.length;
   const bandW = (x1 - x0) / n;
   const cx = (i) => x0 + bandW * (i + 0.5);
   const barW = Math.min(22, bandW * 0.56);
   let s = `<svg viewBox="0 0 ${width} ${height}" class="chart" role="img">`;
   s += `<text x="${x0}" y="10" class="ax-unit">单位：${unit}</text>`;
-  for (let v = 0; v <= hi + 1e-9; v += step) {
-    s += `<line x1="${x0}" y1="${y(v)}" x2="${x1}" y2="${y(v)}" stroke="${v === 0 ? C.axis : C.grid}" stroke-width="1"/>`;
+  for (let v = lo; v <= hi + 1e-9; v += step) {
+    const isZero = Math.abs(v) < 1e-9;
+    s += `<line x1="${x0}" y1="${y(v)}" x2="${x1}" y2="${y(v)}" stroke="${isZero ? C.axis : C.grid}" stroke-width="${isZero ? 1.2 : 1}"/>`;
     s += `<text x="${x0 - 6}" y="${y(v) + 3.5}" text-anchor="end" class="tick">${fmt(v)}</text>`;
   }
   bars.values.forEach((v, i) => {
     if (v == null) return;
-    const yy = y(v), h = Math.max(0.5, y1 - yy);
-    s += `<rect x="${cx(i) - barW / 2}" y="${yy}" width="${barW}" height="${h}" rx="2" fill="${bars.color}"/>`;
+    const yy = y(v);
+    const top = Math.min(yy, yZero), h = Math.max(0.5, Math.abs(yZero - yy));
+    s += `<rect x="${cx(i) - barW / 2}" y="${top}" width="${barW}" height="${h}" rx="2" fill="${bars.color}"/>`;
   });
   const pts = line.values.map((v, i) => (v == null ? null : [cx(i), y(v)]));
   let dPath = "", pen = false;
@@ -90,8 +94,9 @@ function comboBarLine({ width = 700, height = 250, labels, bars, line, unit = "�
   const lastBar = [...bars.values].map((v, i) => [v, i]).filter((x) => x[0] != null).pop();
   if (lastBar) {
     const yy = y(lastBar[0]);
-    if (y1 - yy > 24) s += `<text x="${cx(lastBar[1])}" y="${yy + 13}" text-anchor="middle" class="dlabel" style="fill:#fff">${fmt(lastBar[0])}</text>`;
-    else s += `<text x="${cx(lastBar[1])}" y="${yy - 5}" text-anchor="middle" class="dlabel">${fmt(lastBar[0])}</text>`;
+    if (Math.abs(yZero - yy) > 24) s += `<text x="${cx(lastBar[1])}" y="${Math.min(yy, yZero) + 13}" text-anchor="middle" class="dlabel" style="fill:#fff">${fmt(lastBar[0])}</text>`;
+    else if (lastBar[0] >= 0) s += `<text x="${cx(lastBar[1])}" y="${yy - 5}" text-anchor="middle" class="dlabel">${fmt(lastBar[0])}</text>`;
+    else s += `<text x="${cx(lastBar[1])}" y="${yy + 12}" text-anchor="middle" class="dlabel">${fmt(lastBar[0])}</text>`;
   }
   const lastLine = [...line.values].map((v, i) => [v, i]).filter((x) => x[0] != null).pop();
   if (lastLine) {
@@ -282,9 +287,9 @@ function bandChart({ width = 700, height = 176, points, stats, current, unitLabe
     d += `${pen ? "L" : "M"}${cx(i).toFixed(1)} ${y(p.v).toFixed(1)} `; pen = true;
   });
   s += `<path d="${d}" fill="none" stroke="${C.blue}" stroke-width="1.8" stroke-linejoin="round"/>`;
-  // 当前点
+  // 当前点（当前值缺失，如 TTM 亏损导致 PE 不适用时，不绘制当前标记）
   const lastIdx = [...points.keys()].filter((i) => points[i].v != null).pop();
-  if (lastIdx != null) {
+  if (lastIdx != null && current.v != null) {
     const px = cx(lastIdx), py = y(points[lastIdx].v);
     s += `<circle cx="${px}" cy="${py}" r="4" fill="${C.orange}" stroke="#fff" stroke-width="1.4"/>`;
     const labelY = py < y0 + 20 ? py + 16 : py - 8;
@@ -308,10 +313,14 @@ function targetBar({ width = 700, height = 92, low, mid, high, price }) {
     { v: mid, label: "基准", sub: mid.toFixed(1), color: C.blue },
     { v: high, label: "乐观", sub: high.toFixed(1), color: C.blue },
   ];
+  let prevLabelPx = -Infinity;
   marks.forEach((m) => {
     const px = x(m.v);
     s += `<line x1="${px}" y1="${trackY - 6}" x2="${px}" y2="${trackY + trackH + 6}" stroke="${m.color}" stroke-width="2"/>`;
-    s += `<text x="${px}" y="${trackY - 12}" text-anchor="middle" class="dlabel" style="fill:${C.ink}">${m.label} ${m.sub}</text>`;
+    // 目标区间较窄时标签可能相互重叠：与上一个标签间距不足时上移一行
+    const labelY = px - prevLabelPx < 46 ? trackY - 24 : trackY - 12;
+    prevLabelPx = px;
+    s += `<text x="${px}" y="${labelY}" text-anchor="middle" class="dlabel" style="fill:${C.ink}">${m.label} ${m.sub}</text>`;
   });
   // 现价标记
   const px = x(price);
@@ -381,9 +390,9 @@ function buildHtml(data, analysis, val) {
   const statTiles = [
     { label: "最新价", value: price.toFixed(2), unit: "元", sub: `${q.changePct != null ? signed(q.changePct, 2) : "—"} · ${fmtDate(meta.dataCutoff)}` },
     { label: "总市值", value: fmtMoney(q.totalMarketCap), unit: "", sub: `总股本 ${(q.totalShares / 1e8).toFixed(2)} 亿股` },
-    { label: "PE（TTM）", value: cur.peTtm?.toFixed(2) ?? "—", unit: "x", sub: `5 年分位 ${stats.pePercentileNow?.toFixed(0) ?? "—"}%` },
-    { label: "PB（LF）", value: cur.pb?.toFixed(2) ?? "—", unit: "x", sub: `5 年分位 ${stats.pbPercentileNow?.toFixed(0) ?? "—"}%` },
-    { label: "股息率（TTM）", value: cur.dividendYield?.toFixed(2) ?? "—", unit: "%", sub: `每股股利 ${cur.ttmDps?.toFixed(3)} 元` },
+    { label: "PE（TTM）", value: cur.peTtm?.toFixed(2) ?? "—", unit: cur.peTtm != null ? "x" : "", sub: cur.peTtm != null ? `5 年分位 ${stats.pePercentileNow?.toFixed(0) ?? "—"}%` : "TTM 归母净利为负" },
+    { label: "PB（LF）", value: cur.pb?.toFixed(2) ?? "—", unit: cur.pb != null ? "x" : "", sub: cur.pb != null ? `5 年分位 ${stats.pbPercentileNow?.toFixed(0) ?? "—"}%` : "净资产为负" },
+    { label: "股息率（TTM）", value: cur.dividendYield?.toFixed(2) ?? "—", unit: cur.dividendYield != null ? "%" : "", sub: cur.ttmDps ? `每股股利 ${cur.ttmDps.toFixed(3)} 元` : "近 12 个月无分红" },
   ];
   const keyStrip = [
     { label: "TTM 营业收入", value: fmtMoney(ttm.revenue), sub: signed(ttm.revenueYoy, 2) },
@@ -434,9 +443,9 @@ function buildHtml(data, analysis, val) {
           <div><span class="tn-label">乐观</span><span class="tn-val">${target.high.toFixed(1)}</span></div>
         </div>
         ${targetBar({ width: 430, height: 88, low: target.low, mid: target.mid, high: target.high, price })}
-        <div class="target-foot">中枢较现价 <b>${signed(upsideMid)}</b>；含股息（${cur.dividendYield?.toFixed(2)}%）约 <b>${signed(upsideMid + (cur.dividendYield ?? 0))}</b></div>
+        <div class="target-foot">中枢较现价 <b>${signed(upsideMid)}</b>；${cur.dividendYield != null ? `含股息（${cur.dividendYield.toFixed(2)}%）约 <b>${signed(upsideMid + cur.dividendYield)}</b>` : `近 12 个月无分红`}</div>
         <table class="mini-table">
-          <tr><th>估值区间</th><td>PE(TTM) <b>${analysis.valuation?.peRange?.join(" – ") ?? "—"}x</b></td><td>PB <b>${analysis.valuation?.pbRange?.join(" – ") ?? "—"}x</b></td></tr>
+          <tr><th>估值区间</th><td>PE(TTM) <b>${analysis.valuation?.peRange?.length ? `${analysis.valuation.peRange.join(" – ")}x` : "不适用"}</b></td><td>PB <b>${analysis.valuation?.pbRange?.join(" – ") ?? "—"}x</b></td></tr>
         </table>
       </div>
     </div>
@@ -470,28 +479,37 @@ function buildHtml(data, analysis, val) {
     const restV = regionRest.reduce((s, x) => s + (x.income ?? 0), 0);
     regionItems.push({ label: "其他地区", value: restV, share: regionRest.reduce((s, x) => s + (x.ratio ?? 0), 0) });
   }
-  const productItems = byProduct.map((p) => ({
+  const productItems = byProduct.filter((p) => (p.ratio ?? 0) >= 0.5).map((p) => ({
     label: p.name.length > 9 ? p.name.slice(0, 9) : p.name,
     value: p.income ?? 0,
     share: p.ratio ?? ((p.income ?? 0) / prodSum) * 100,
     grossMargin: p.grossMargin,
   }));
   // 收入结构趋势（近 6 期，按产品）
-  const periodsAsc = [...comp.periods].slice(0, 6).reverse();
-  const seriesNames = (() => {
-    const base = latestComp?.byProduct?.map((x) => x.name) ?? [];
-    const set = new Set(base);
-    periodsAsc.forEach((p) => p.byProduct.forEach((x) => { if (!set.has(x.name)) { set.add(x.name); base.push(x.name); } }));
-    return base.slice(0, 5);
-  })();
+  // 东财各报告期产品名称口径不完全一致（如「太阳能光伏发电」vs「光伏发电」、「蒸汽销售」vs「蒸汽」、「其他(补充)」vs「其他」），归并后再做堆叠
+  const COMP_ALIAS = { "电": "电力", "电力产品": "电力", "热力产品": "热力", "大宗商品": "煤炭", "商品贸易": "煤炭", "煤炭贸易": "煤炭" };
+  const canonCompName = (nm) => {
+    let s = String(nm ?? "").trim();
+    s = s.replace(/^太阳能(?=光伏|风)/, "").replace(/^其他\s*[（(]补充[)）]$/, "其他");
+    s = s.replace(/(销售|业务)$/, "");
+    return COMP_ALIAS[s] ?? s;
+  };
+  // 仅保留半年报/年报口径（Q1、Q3 季报的产品分类口径常与前两者不同，如仅披露「电力销售/其他业务」）
+  const periodsAsc = [...comp.periods].filter((p) => /-(06|12)-/.test(p.date ?? "")).slice(0, 6).reverse();
+  const seriesNames = [...new Set((latestComp?.byProduct?.map((x) => canonCompName(x.name)) ?? []).filter(Boolean))].slice(0, 5);
   const stackColors = [C.blue, C.orange, C.aqua, C.yellow, C.violet];
   const stackRows = periodsAsc.map((p) => {
+    const periodTotal = p.byProduct.reduce((s, x) => s + (x.income ?? 0), 0);
     const parts = {};
-    let total = 0;
-    for (const x of p.byProduct) { if (seriesNames.includes(x.name)) { parts[x.name] = x.income ?? 0; total += x.income ?? 0; } }
-    if (total === 0) return null;
+    let matched = 0;
+    for (const x of p.byProduct) {
+      const n = canonCompName(x.name);
+      if (seriesNames.includes(n)) { parts[n] = (parts[n] ?? 0) + (x.income ?? 0); matched += x.income ?? 0; }
+    }
+    // 跳过产品口径不一致的报告期（如季报仅披露「电力销售/其他业务」），避免与产品口径混排
+    if (!periodTotal || matched / periodTotal < 0.7) return null;
     const ratioParts = {};
-    for (const k of seriesNames) ratioParts[k] = ((parts[k] ?? 0) / total) * 100;
+    for (const k of seriesNames) ratioParts[k] = ((parts[k] ?? 0) / matched) * 100;
     return { label: p.label, parts: ratioParts };
   }).filter(Boolean);
 
@@ -526,10 +544,10 @@ function buildHtml(data, analysis, val) {
       <div class="card">
         <h4 class="card-h2">按业务 / 产品（营业收入 · 占比${byProduct.some((x) => x.grossMargin != null) ? " · 毛利率" : ""}）</h4>
         ${productItems.length ? hbar({
-          width: 336, rowH: 30, labelW: 82, valueW: 120, items: productItems, color: C.blue,
+          width: 336, rowH: 30, labelW: 100, valueW: 120, items: productItems, color: C.blue,
           fmtValue: (it) => `${(it.value / 1e8).toFixed(it.value >= 1e10 ? 0 : 0)} 亿 · ${it.share.toFixed(1)}%`,
         }) : `<p class="p small muted">暂无按产品口径的收入构成数据。</p>`}
-        ${byProduct.some((x) => x.grossMargin != null) ? `<div class="cap">毛利率：${byProduct.map((x) => `${esc(x.name)} ${x.grossMargin?.toFixed(1)}%`).join(" · ")}</div>` : ""}
+        ${byProduct.some((x) => x.grossMargin != null) ? `<div class="cap">毛利率：${byProduct.map((x) => `${esc(x.name)} ${x.grossMargin != null ? x.grossMargin.toFixed(1) + "%" : "—"}`).join(" · ")}</div>` : ""}
       </div>
       <div class="card">
         <h4 class="card-h2">按地区（营业收入 · 占比）</h4>
@@ -543,7 +561,7 @@ function buildHtml(data, analysis, val) {
     <div class="sec-sub">收入结构趋势 <span class="muted">（近 ${stackRows.length} 个报告期，按业务口径占比 %) </span></div>
     <div class="card">
       ${legendHtml(seriesNames.map((nm, i) => ({ name: nm, color: stackColors[i % stackColors.length] })))}
-      ${stacked100({ width: 700, rows: stackRows, seriesNames, colors: stackColors, rowH: 27 })}
+      ${stacked100({ width: 700, rows: stackRows, seriesNames, colors: stackColors, rowH: stackRows.length > 5 ? 22 : 27 })}
       <div class="cap">读数：${esc(seriesTrendNote(analysis))}</div>
     </div>
     ${pfoot(meta, 2, 6)}
@@ -559,6 +577,10 @@ function buildHtml(data, analysis, val) {
     { label: "TTM", revenue: ttm.revenue, revenueYoy: ttm.revenueYoy, netProfit: ttm.netProfit, netProfitYoy: ttm.netProfitYoy, deduct: ttm.deductNetProfit, ocf: ttm.operatingCashFlow, roe: ttm.roeAnnualized, grossMargin: null, netMargin: ttm.netMargin },
   ];
   const yoyFmt = (v) => `${v > 0 ? "+" : ""}${v.toFixed(0)}%`;
+  // 亏损/微利基数导致的极端同比（丨增速丨>400%）会把其余季度压缩成一条直线，绘图时跳过，并在图注说明
+  const yoyClamp = (arr) => arr.map((v) => (v != null && Math.abs(v) > 400 ? null : v));
+  const yoyExtreme = [...revYoy, ...npYoy].some((v) => v != null && Math.abs(v) > 400);
+  const revYoyPlot = yoyClamp(revYoy), npYoyPlot = yoyClamp(npYoy);
   const page3 = `
   <section class="page">
     <div class="sec-title"><span class="sec-no">02</span>近 5 年季度业绩趋势 <span class="sec-sub">${esc(quarters[0].period)} – ${esc(quarters.at(-1).period)} · 共 ${quarters.length} 个季度（单季口径）</span></div>
@@ -571,7 +593,8 @@ function buildHtml(data, analysis, val) {
     <div class="card">
       <h4 class="card-h2">单季同比增速：营业收入 vs 归母净利润</h4>
       ${legendHtml([{ name: "营业收入同比", color: C.blue }, { name: "归母净利润同比", color: C.orange }])}
-      ${multiLine({ width: 700, height: 188, labels: qLabels, series: [{ values: revYoy, color: C.blue }, { values: npYoy, color: C.orange }], unit: "%", tickEvery: 2, fmt: yoyFmt })}
+      ${multiLine({ width: 700, height: 188, labels: qLabels, series: [{ values: revYoyPlot, color: C.blue }, { values: npYoyPlot, color: C.orange }], unit: "%", tickEvery: 2, fmt: yoyFmt })}
+      ${yoyExtreme ? `<div class="cap">注：亏损/微利基数或合并范围变化导致的极端同比（丨增速丨>400%）未在图中绘制，完整数据见第 6 页附表。</div>` : ""}
     </div>
     <div class="card">
       <h4 class="card-h2">年度摘要</h4>
@@ -592,6 +615,12 @@ function buildHtml(data, analysis, val) {
   const assetItems = (bal.assetBreakdown ?? []).map((x) => ({ label: x.name, value: x.value, share: (x.value / (bal.totalAssets || 1)) * 100 }));
   const liabItems = (bal.liabilityBreakdown ?? []).map((x) => ({ label: x.name, value: x.value, share: (x.value / (bal.totalLiabilities || 1)) * 100 }));
   const bq = quarters;
+  // 亏损或微利季度较多时，「经营现金流 / 净利润」会出现极端值，改用「经营现金流 / 营收」衡量现金创造能力
+  const lossQuarters = bq.filter((x) => x.netProfit != null && x.netProfit <= 0).length;
+  const ocfQualityMini = lossQuarters / (bq.length || 1) >= 0.35
+    ? { title: "经营现金流 / 营收", unit: "%", values: bq.map((x) => (x.operatingCashFlow != null && x.revenue ? (x.operatingCashFlow / x.revenue) * 100 : null)), fmt: (v) => v.toFixed(0), color: C.magenta }
+    : { title: "经营现金流 / 净利润", unit: "x", values: bq.map((x) => (x.operatingCashFlow != null && x.netProfit ? x.operatingCashFlow / x.netProfit : null)), fmt: (v) => v.toFixed(2), color: C.magenta };
+  const roeExtreme = !isBank && bq.some((x) => x.roeAnnualized != null && Math.abs(x.roeAnnualized) > 100);
   const miniSpecs = isBank
     ? [
         { title: "净息差 NIM", unit: "%", values: bq.map((x) => x.nim), fmt: (v) => v.toFixed(2), color: C.blue },
@@ -604,10 +633,10 @@ function buildHtml(data, analysis, val) {
     : [
         { title: "毛利率", unit: "%", values: bq.map((x) => x.grossMargin ?? x.grossMarginCalc), fmt: (v) => v.toFixed(1), color: C.blue },
         { title: "净利率", unit: "%", values: bq.map((x) => x.netMargin), fmt: (v) => v.toFixed(1), color: C.orange },
-        { title: "年化 ROE", unit: "%", values: bq.map((x) => x.roeAnnualized), fmt: (v) => v.toFixed(1), color: C.aqua },
+        { title: "年化 ROE", unit: "%", values: bq.map((x) => (x.roeAnnualized != null && Math.abs(x.roeAnnualized) > 100 ? null : x.roeAnnualized)), fmt: (v) => v.toFixed(1), color: C.aqua },
         { title: "资产负债率", unit: "%", values: bq.map((x) => x.debtRatio), fmt: (v) => v.toFixed(1), color: C.violet },
         { title: "收现 / 营收", unit: "%", values: bq.map((x) => (x.cashInflow != null && x.revenue ? (x.cashInflow / x.revenue) * 100 : null)), fmt: (v) => v.toFixed(0), color: C.green },
-        { title: "经营现金流 / 净利润", unit: "x", values: bq.map((x) => (x.operatingCashFlow != null && x.netProfit ? x.operatingCashFlow / x.netProfit : null)), fmt: (v) => v.toFixed(2), color: C.magenta },
+        ocfQualityMini,
       ];
   const cashLabel = isBank ? "收取利息、手续费及佣金的现金（单季）" : "销售商品、提供劳务收到的现金（单季）";
   const page4 = `
@@ -634,6 +663,7 @@ function buildHtml(data, analysis, val) {
       <div class="mini-grid">
         ${miniSpecs.map((m) => `<div class="mini"><div class="mini-t">${esc(m.title)}</div>${miniLine({ width: 216, height: 108, values: m.values, labels: qLabels, color: m.color, fmt: m.fmt })}</div>`).join("")}
       </div>
+      ${roeExtreme ? `<div class="cap">注：年化 ROE 图中未绘制丨ROE丨>100% 的极端值（极低或负净资产导致，口径失真）。</div>` : ""}
       <div class="cap">读数：${esc(analysis.financial?.solvency ?? "")}</div>
       <div class="cap">财务面结论：${esc(analysis.financial?.conclusion ?? "")}</div>
     </div>
@@ -654,7 +684,7 @@ function buildHtml(data, analysis, val) {
     const curMetric = m.metric === "pe" ? cur.peTtm : m.metric === "pb" ? cur.pb : cur.dividendYield ? cur.dividendYield / 100 : null;
     const curText = m.metric === "dividendYield" ? (curMetric != null ? `${(curMetric * 100).toFixed(2)}%` : "—") : curMetric != null ? `${curMetric.toFixed(2)}x` : "—";
     const implied = `${m.pLow?.toFixed(1)} / ${m.pMid?.toFixed(1)} / ${m.pHigh?.toFixed(1)}`;
-    const impliedMult = cur.epsTtm
+    const impliedMult = cur.epsTtm && cur.epsTtm > 0
       ? [m.pLow, m.pMid, m.pHigh].map((p) => `${(p / cur.epsTtm).toFixed(2)}x`).join(" / ")
       : "—";
     return `<div class="mcard">
@@ -668,6 +698,14 @@ function buildHtml(data, analysis, val) {
       <p class="mc-rat">${esc(m.rationale ?? "")}</p>
     </div>`;
   }).join("");
+  // PE 历史区间：仅在样本充分且无极端失真（亏损、微利导致的几百倍 PE）时展示，否则给出说明
+  const pePts = monthly.map((p) => p.peTtm).filter((v) => v != null);
+  const peSkew = pePts.length && stats.pe?.median ? Math.max(...pePts) / stats.pe.median : 1;
+  const peChartOk = cur.peTtm != null && pePts.length / (monthly.length || 1) >= 0.6 && peSkew <= 3;
+  const peChartHtml = peChartOk
+    ? `${bandChart({ width: 336, height: 140, points: monthly.map((p) => ({ date: p.date, v: p.peTtm })), stats: stats.pe, current: { v: cur.peTtm, percentile: stats.pePercentileNow }, unitLabel: "PE(TTM) · 倍", fmt: (v) => v.toFixed(1) })}
+        <div class="stat-line">当前 <b>${cur.peTtm?.toFixed(2)}x</b> · 中位 ${stats.pe?.median}x · 25/75 分位 ${stats.pe?.p25}/${stats.pe?.p75}x · 区间 ${stats.pe?.min}–${stats.pe?.max}x</div>`
+    : `<p class="p small muted" style="min-height:128px;display:flex;align-items:center;line-height:1.7">${esc(analysis.valuation?.peChartNote ?? "TTM 归母净利为负或历史 EPS 波动过大，PE(TTM) 失去可比性，本报告以 PB 与正常化盈利作为主要估值锚。")}</p>`;
   const page5 = `
   <section class="page">
     <div class="sec-title"><span class="sec-no">04</span>估值分析与目标价位 <span class="sec-sub">近 5 年月末收盘价 × 当时已披露财报（不复权）</span></div>
@@ -680,8 +718,7 @@ function buildHtml(data, analysis, val) {
     <div class="grid-2">
       <div class="card">
         <h4 class="card-h2">PE（TTM）5 年区间</h4>
-        ${bandChart({ width: 336, height: 140, points: monthly.map((p) => ({ date: p.date, v: p.peTtm })), stats: stats.pe, current: { v: cur.peTtm, percentile: stats.pePercentileNow }, unitLabel: "PE(TTM) · 倍", fmt: (v) => v.toFixed(1) })}
-        <div class="stat-line">当前 <b>${cur.peTtm?.toFixed(2)}x</b> · 中位 ${stats.pe?.median}x · 25/75 分位 ${stats.pe?.p25}/${stats.pe?.p75}x · 区间 ${stats.pe?.min}–${stats.pe?.max}x</div>
+        ${peChartHtml}
       </div>
       <div class="card">
         <h4 class="card-h2">PB（LF）5 年区间</h4>
@@ -726,7 +763,7 @@ function buildHtml(data, analysis, val) {
         <div class="cc-rating"><span class="rating-pill">${esc(rating.label)}</span><span class="muted">${esc(rating.score ?? "")} · ${esc(rating.horizon ?? "12 个月")}</span></div>
         <p class="p small">${esc(analysis.conclusion ?? "")}</p>
         <div class="cc-target">目标价 <b>${target.low.toFixed(1)} – ${target.high.toFixed(1)}</b> 元（中枢 <b>${target.mid.toFixed(1)}</b> 元）</div>
-        <div class="cc-target">估值区间 PE(TTM) <b>${analysis.valuation?.peRange?.join("–") ?? "—"}x</b> · PB <b>${analysis.valuation?.pbRange?.join("–") ?? "—"}x</b></div>
+        <div class="cc-target">估值区间 PE(TTM) <b>${analysis.valuation?.peRange?.length ? `${analysis.valuation.peRange.join("–")}x` : "不适用"}</b> · PB <b>${analysis.valuation?.pbRange?.length ? `${analysis.valuation.pbRange.join("–")}x` : "—"}</b></div>
       </div>
     </div>
     <div class="card">
