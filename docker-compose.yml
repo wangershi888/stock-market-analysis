@@ -1,0 +1,10 @@
+services:
+  stock-market-analysis:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: stock-market-analysis:latest
+    container_name: stock-market-analysis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3000"
